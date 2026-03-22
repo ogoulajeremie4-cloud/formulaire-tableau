@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="formulaire.html" class="active">Inscription</a>
+            <a href="tableau.html">Tableau des inscrits</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <section class="card">
+            <h1>Formulaire d'inscription</h1>
+            <p class="description">
+                Inscrivez-vous sur notre plateforme afin d’obtenir les dernières tendances
+                dans le domaine du développement web.
+            </p>
+
+            <form>
+                <fieldset>
+                    <legend>Informations personnelles</legend>
+
+                    <div class="form-group">
+                        <label for="prenom">Prénom</label>
+                        <input type="text" id="prenom" placeholder="Entrez votre prénom">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="nom">Nom</label>
+                        <input type="text" id="nom" placeholder="Entrez votre nom">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="exemple@email.com">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Sexe</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="sexe"> Homme</label>
+                            <label><input type="radio" name="sexe"> Femme</label>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="adresse">Adresse</label>
+                        <select id="adresse">
+                            <option>Dakar</option>
+                            <option>Thiès</option>
+                            <option>Saint-Louis</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="photo">Photo de profil</label>
+                        <input type="file" id="photo">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Coordonnées</legend>
+
+                    <div class="form-group">
+                        <label for="telephone">Numéro de téléphone</label>
+                        <input type="text" id="telephone" placeholder="+221 77 800 00 00">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Ce numéro est-il sur WhatsApp ?</label>
+                        <div class="radio-group">
+                            <label><input type="radio" name="whatsapp"> Oui</label>
+                            <label><input type="radio" name="whatsapp"> Non</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <button type="submit" class="btn">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+</body>
+</html>
